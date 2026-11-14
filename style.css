@@ -21,12 +21,12 @@ a {
   padding: 36px 34px;
 }
 
-.header-container {
+.header-container, .hero-container, .members-container {
   max-width: 1363px;
   margin-inline: auto;
 }
 
-.header-nav {
+.header-nav, .members-list {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -91,5 +91,4 @@ a {
 .hero-scroll:hover {
   filter: brightness(0) saturate(100%) invert(4%) sepia(4%) saturate(6%) hue-rotate(320deg) brightness(95%) contrast(85%);
 }
-
 
