@@ -4,15 +4,13 @@
 }
 
 * {
-  margin: 0;
-  padding: 0;
-}
-
-body {
   font-family: "Onest", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 a {
@@ -34,6 +32,13 @@ a {
   align-items: center;
 }
 
+.header-logo, .hero-title {
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
 .header-list {
   display: flex;
   list-style: none;
@@ -46,19 +51,45 @@ a {
 }
 
 .header-list-link.active {
-  color: var(--dark);
+  color: var(--gray);
   font-weight: 500;
 }
 
 .header-list-link:hover {
-  color: var(--dark);
+  color: var(--black);
 }
 
-
-.unbounded-logo {
-  font-family: "Unbounded", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 500;
-  font-style: normal;
+.hero {
+  padding: 320px;
 }
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 96px;
+}
+
+.hero-description {
+  font-size: 32px;
+  color: var(--gray);
+  margin-top: 205px;
+}
+
+.hero-scroll {
+  filter: brightness(0) saturate(100%) invert(27%) sepia(0%) saturate(1418%) hue-rotate(190deg) brightness(108%) contrast(85%);
+  border: 1px solid var(--gray);
+  border-radius: 100px;
+  margin-bottom: 205px;
+  transition: color 0.1s;
+}
+
+.hero-scroll:hover {
+  filter: brightness(0) saturate(100%) invert(4%) sepia(4%) saturate(6%) hue-rotate(320deg) brightness(95%) contrast(85%);
+}
+
 
