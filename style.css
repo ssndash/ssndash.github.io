@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header {
+  padding: 36px 34px;
+}
+
+.header-container {
+  max-width: 1363px;
+  margin-inline: auto;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-list {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+/* .header-list-link { */
+
+/* } */
+
+.unbounded-logo {
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
