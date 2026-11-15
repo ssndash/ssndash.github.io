@@ -13,15 +13,25 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding: 110px;
+  scroll-behavior: smooth;
+}
+
 a {
   text-decoration: none;
 }
 
 .header {
+  position: fixed;
+  width: 100%;
+  background: white;
+  z-index: 99;
+  top: 0;
   padding: 36px 34px;
 }
 
-.header-container, .hero-container, .lists-container {
+.header-container, .hero-container, .lists-container, .footer-container {
   max-width: 1363px;
   margin-inline: auto;
 }
@@ -59,8 +69,12 @@ a {
   color: var(--black);
 }
 
+main {
+  margin-top: 112px;
+}
+
 .hero {
-  padding: 150px;
+  padding: 240px;
 }
 
 .hero-content {
@@ -81,8 +95,6 @@ a {
 
 .hero-scroll {
   filter: brightness(0) saturate(100%) invert(27%) sepia(0%) saturate(1418%) hue-rotate(190deg) brightness(108%) contrast(85%);
-  border: 1px solid var(--gray);
-  border-radius: 100px;
   transition: color 0.1s;
 }
 
@@ -90,13 +102,18 @@ a {
   filter: brightness(0) saturate(100%) invert(4%) sepia(4%) saturate(6%) hue-rotate(320deg) brightness(95%) contrast(85%);
 }
 
+.hero-scroll-image {
+  border: 1px solid var(--gray);
+  border-radius: 100px;
+}
+
 .members-list, .projects-list, .contacts-list {
-  display: flex;
-  flex-wrap: wrap;  
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
-  max-width: 750px;
+  max-width: 650px;
   margin: 0 auto;
+  padding-bottom: 100px;
   list-style: none;
   text-align: center;
 }
@@ -105,6 +122,15 @@ a {
   text-align: center;
 }
 
+.list-image {
+  margin-top: 20px;
+}
+
 .footer {
   text-align: center;
+  padding-bottom: 35px;
+}
+
+.footer-text {
+  color: var(--gray);
 }
