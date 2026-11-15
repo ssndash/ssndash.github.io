@@ -21,12 +21,12 @@ a {
   padding: 36px 34px;
 }
 
-.header-container, .hero-container, .members-container {
+.header-container, .hero-container, .lists-container {
   max-width: 1363px;
   margin-inline: auto;
 }
 
-.header-nav, .members-list {
+.header-nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -45,7 +45,7 @@ a {
   gap: 15px;
 }
 
-.header-list-link {
+.header-list-link, .member-list-link {
   color: var(--gray);
   transition: color 0.1s;
 }
@@ -55,7 +55,7 @@ a {
   font-weight: 500;
 }
 
-.header-list-link:hover {
+.header-list-link:hover, .member-list-link:hover {
   color: var(--black);
 }
 
@@ -92,3 +92,14 @@ a {
   filter: brightness(0) saturate(100%) invert(4%) sepia(4%) saturate(6%) hue-rotate(320deg) brightness(95%) contrast(85%);
 }
 
+.members-list, .projects-list {
+  display: flex;  
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  text-align: center;
+}
+
+.list-text {
+  text-align: center;
+}
