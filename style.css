@@ -55,7 +55,7 @@ a {
   gap: 15px;
 }
 
-.header-list-link, .member-list-link, .contacts-list-link {
+.header-list-link, .member-list-link, .projects-list-link, .contacts-list-link {
   color: var(--gray);
   transition: color 0.1s;
 }
@@ -65,7 +65,7 @@ a {
   font-weight: 500;
 }
 
-.header-list-link:hover, .member-list-link:hover, .contacts-list-link:hover {
+.header-list-link:hover, .member-list-link:hover, .projects-list-link:hover, .contacts-list-link:hover {
   color: var(--black);
 }
 
@@ -122,8 +122,10 @@ main {
   text-align: center;
 }
 
-.list-image {
+.list-image, .non-square-list-image {
   margin-top: 20px;
+  background-color: black;
+  padding: 20px;
 }
 
 .footer {
