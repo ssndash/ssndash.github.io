@@ -18,6 +18,10 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  background-color: #331342;
+}
+
 a {
   text-decoration: none;
 }
@@ -25,7 +29,7 @@ a {
 .header {
   position: fixed;
   width: 100%;
-  background: white;
+  background: #49215c;
   z-index: 99;
   top: 0;
   padding: 36px 34px;
@@ -126,6 +130,7 @@ main {
   margin-top: 20px;
   background-color: black;
   padding: 20px;
+  border-radius: 30px;
 }
 
 .footer {
