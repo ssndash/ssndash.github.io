@@ -124,9 +124,22 @@ main {
 
 .list-image, .non-square-list-image {
   margin-top: 20px;
-  background-color: black;
-  padding: 20px;
-  border-radius: 30px;
+  background-color: var(--gray);
+  padding: 18px;
+}
+
+.members-list-item, .projects-list-item, .contacts-list-item {
+  transform: scale(1.0);
+  transition: ease 0.2s;
+  transition: ease-out 0.3s;
+}
+
+.members-list-item:hover, .projects-list-item:hover, .contacts-list-item:hover {
+  transform: scale(1.05);
+}
+
+.member-list-nolink {
+  color: var(--gray)
 }
 
 .footer {
