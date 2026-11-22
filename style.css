@@ -136,7 +136,7 @@ main {
   margin-top: 20px;
   background-color: black;
   padding: 20px;
-  background-color: rgba(37, 37, 37, 0.5);
+  background-color: rgb(35, 28, 47, 0.5);
   padding: 18px;
   box-shadow: 0.5px 0.5px 5px var(--dark-purple);
 }
