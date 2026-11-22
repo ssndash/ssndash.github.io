@@ -1,6 +1,8 @@
 :root {
-  --black: #1C1C1C;
-  --gray: #525252;
+  --white: #E4E4E4;
+  --gray: #CDCDCD;
+  --purple: #3F384C;
+  --dark-purple: #231C2F;
 }
 
 * {
@@ -18,14 +20,22 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  background-color: var(--purple);
+}
+
 a {
   text-decoration: none;
+}
+
+h1, p {
+  color: #FCFCFC;
 }
 
 .header {
   position: fixed;
   width: 100%;
-  background: white;
+  background: var(--dark-purple);
   z-index: 99;
   top: 0;
   padding: 36px 34px;
@@ -55,7 +65,7 @@ a {
   gap: 15px;
 }
 
-.header-list-link, .member-list-link, .projects-list-link, .contacts-list-link {
+.header-list-link, .member-list-link, .projects-list-link, .contacts-list-link, .footer-text, .footer-mail {
   color: var(--gray);
   transition: color 0.1s;
 }
@@ -65,8 +75,8 @@ a {
   font-weight: 500;
 }
 
-.header-list-link:hover, .member-list-link:hover, .projects-list-link:hover, .contacts-list-link:hover {
-  color: var(--black);
+.header-list-link:hover, .member-list-link:hover, .projects-list-link:hover, .contacts-list-link:hover, .footer-mail:hover {
+  color: var(--white);
 }
 
 main {
@@ -94,12 +104,12 @@ main {
 }
 
 .hero-scroll {
-  filter: brightness(0) saturate(100%) invert(27%) sepia(0%) saturate(1418%) hue-rotate(190deg) brightness(108%) contrast(85%);
+  filter: brightness(0) saturate(100%) invert(87%) sepia(96%) saturate(1%) hue-rotate(299deg) brightness(83%) contrast(95%);
   transition: color 0.1s;
 }
 
 .hero-scroll:hover {
-  filter: brightness(0) saturate(100%) invert(4%) sepia(4%) saturate(6%) hue-rotate(320deg) brightness(95%) contrast(85%);
+  filter: brightness(0) saturate(100%) invert(94%) sepia(1%) saturate(33%) hue-rotate(314deg) brightness(110%) contrast(79%);
 }
 
 .hero-scroll-image {
@@ -124,15 +134,31 @@ main {
 
 .list-image, .non-square-list-image {
   margin-top: 20px;
+<<<<<<< Updated upstream
   background-color: black;
   padding: 20px;
+=======
+  background-color: rgba(37, 37, 37, 0.5);
+  padding: 18px;
+  box-shadow: 0.5px 0.5px 5px var(--dark-purple);
+}
+
+.members-list-item, .projects-list-item, .contacts-list-item {
+  transform: scale(1.0);
+  transition: ease 0.2s;
+  transition: ease-out 0.3s;
+}
+
+.members-list-item:hover, .projects-list-item:hover, .contacts-list-item:hover {
+  transform: scale(1.05);
+}
+
+.member-list-nolink {
+  color: var(--gray)
+>>>>>>> Stashed changes
 }
 
 .footer {
   text-align: center;
   padding-bottom: 35px;
-}
-
-.footer-text {
-  color: var(--gray);
 }
