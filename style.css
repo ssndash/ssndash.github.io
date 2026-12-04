@@ -151,7 +151,7 @@ main {
   transform: scale(1.05);
 }
 
-.member-list-nolink {
+.header-list-nolink, .member-list-nolink {
   color: var(--gray)
 }
 
